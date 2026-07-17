@@ -1,4 +1,4 @@
-// Program..
+//Addition Program..
 #include<stdio.h>
 int main()
 {
@@ -9,3 +9,96 @@ int main()
     printf("Sum = %d",sum);
     return 0;
 }
+
+OUTPUT:
+Enter two number:10
+8
+sum = 18
+
+=== Code Execution Successful ===
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+// Subtraction program..
+#include<stdio.h>
+int main()
+{
+    int a,b,difference;
+    printf("Enter two number:");
+    scanf("%d%d", &a,&b);
+    difference = a-b;
+    printf("difference = %d",difference);
+    return 0;
+}
+
+OUTPUT:
+Enter two number:10
+8
+difference = 2
+
+=== Code Execution Successful ===
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+// Multiplication Program..
+#include<stdio.h>
+int main()
+{
+    int a,b,product;
+    printf("Enter two number:");
+    scanf("%d%d", &a,&b);
+    product = a*b;
+    printf("product = %d",product);
+    return 0;
+}
+
+OUTPUT:
+Enter two number:10
+5
+product = 50
+
+=== Code Execution Successful ===
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+//Division Program..
+#include<stdio.h>
+int main()
+{
+    int a,b,quotient;
+    printf("Enter two number:");
+    scanf("%d%d", &a,&b);
+    quotient = a/b;
+    printf("quotient = %d",quotient);
+    return 0;
+}
+
+OUTPUT:
+Enter two number:2
+2
+quotient = 1
+
+=== Code Execution Successful ===
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+//Average program..
+#include<stdio.h>
+int main()
+{
+    int a,b,c,avg,sum;
+    printf("Enter three number:");
+    scanf("%d%d%d", &a,&b,&c);
+    sum = a+b+c;
+    avg =sum/3;
+    printf("Average = %d",avg);
+    return 0;
+}
+
+OUTPUT:
+Enter three number:15
+25
+20
+Average = 20
+
+=== Code Execution Successful ===
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
