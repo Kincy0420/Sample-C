@@ -1,0 +1,138 @@
+// Finding Large number:
+#include <stdio.h>
+int main() 
+{
+    int a,b,c;
+    printf("Enter three numbers:");
+    scanf("%d%d%d",&a,&b,&c);
+    
+    if(a>=b&&a>=c)
+    printf("%d is the Largest",a);
+    else if(b>=c)
+    printf("%d is the Largest",b);
+    else 
+    printf("%d is the Largest",c);
+    return 0;
+}
+
+OUTPUT:
+Enter three numbers:2 8 16
+16 is the Largest
+
+=== Code Execution Successful ===
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+// Finding small number:
+#include <stdio.h>
+int main() 
+{
+    int a,b,c;
+    printf("Enter three numbers:");
+    scanf("%d%d%d",&a,&b,&c);
+    
+    if(a<=b&&a<=c)
+    printf("%d is the Smallest",a);
+    else if(b<=c)
+    printf("%d is the Smallest",b);
+    else          
+    printf("%d is the Smallest",c);
+    return 0;
+}
+
+OUTPUT:
+Enter three numbers:42
+91
+82
+42 is the Smallest
+
+=== Code Execution Successful ===
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+//Finding largest amoung four number:
+#include <stdio.h>
+int main() 
+{
+    int a,b,c,d;
+    printf("Enter four numbers:");
+    scanf("%d%d%d%d",&a,&b,&c,&d);
+    
+    if(a>=b&&a>=c&&a>=d)
+    printf("%d is the Largest",a);
+    else if(b>=c&&b>=d)
+    printf("%d is the Largest",b);
+    else if(c>=d) 
+    printf("%d is the Largest",c);
+    else
+    printf("%d is the Largest",d);
+    return 0;
+}
+
+OUTPUT:
+Enter four numbers:10
+58
+64
+28
+64 is the Largest
+
+=== Code Execution Successful ===
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+//check three numbeers are equal:
+#include <stdio.h>
+
+int main() 
+{
+    int a,b,c;
+    printf("Enter three numbers:");
+    scanf("%d%d%d",&a,&b,&c);
+    
+    if(a==b&&b==c)
+    printf("All three values are equal",a,b,c);
+    else
+    printf(" values are not equal",a,b,c);
+    return 0;
+}
+
+OUTPUT:
+Enter three numbers:225
+1256
+125
+ values are not equal
+
+=== Code Execution Successful ===
+
+Enter three numbers:50
+50
+50
+All three values are equal
+
+=== Code Execution Successful ===
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Modification:
+//Finding second large number:
+#include <stdio.h>
+
+int main() 
+{
+    int a,b,c;
+    printf("Enter three numbers:");
+    scanf("%d%d%d",&a,&b,&c);
+    
+    if((a>=b&&a<=c)||(a>=c&&a<=b))
+    printf("%d is the Second Largest",a);
+    else if((b >= a && b <= c) || (b >= c && b <= a))
+    printf("%d is the Second Largest",b);
+    else 
+    printf("%d is the Second Largest",c);
+    return 0;
+}
+
+OUTPUT:
+Enter three numbers:2
+5
+9
+5 is the Second Largest
+
+=== Code Execution Successful ===
+--------------------------------------------------------------------------------------------------------------------
+
