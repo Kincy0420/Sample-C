@@ -28,3 +28,38 @@ your are eligible for voting
 
 === Code Execution Successful ===
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// checking either pass or fail
+#include<stdio.h>
+int main()
+{
+    int no1,no2,no3,total;
+    printf("Enter three numbers:");
+    scanf("%d%d%d",&no1,&no2,&no3);
+    total=no1+no2+no3;
+    if(total>250)
+    {
+        printf("you are pass in exam");
+    }
+    else
+    {
+        printf("better luck next time");
+    }
+    return 0;
+}
+
+OUTPUT:
+
+Enter three numbers:100
+100
+100
+you are pass in exam
+
+=== Code Execution Successful ===
+
+Enter three numbers:100
+100
+49
+better luck next time
+
+=== Code Execution Successful ===
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
