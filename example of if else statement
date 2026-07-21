@@ -1,0 +1,30 @@
+//checking eligible for voting
+#include<stdio.h>
+int main()
+{
+    int age;
+    printf("Enter your Age:");
+    scanf("%d",&age);
+    if(age>=18)
+    {
+        printf("your are eligible for voting");
+    }
+    else
+    {
+        printf("your have no eligiblity for voting");
+    }
+    return 0;
+}
+
+OUTPUT:
+
+Enter your Age:15
+your have no eligiblity for voting
+
+=== Code Execution Successful ===
+
+Enter your Age:52
+your are eligible for voting
+
+=== Code Execution Successful ===
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
